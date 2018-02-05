@@ -1,4 +1,4 @@
-Names are used to refer to entities into the program-
+Names are used to refer to entities into the program
 
 ## Declaration
 A declaration can be of two types:
