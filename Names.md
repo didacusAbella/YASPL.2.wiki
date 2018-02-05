@@ -24,7 +24,7 @@ def functionName(variabledeclarationsList;) :parameterdelcarations;{
 };
 ```
 
-where variabledeclarationList is a set of variable declaration and parameter declaration is a set of another variable declaration. This type of form is useful to create function that return multiple parameter. Example:
+where variabledeclarationList is a set of variable declaration and parameter declaration is a set of another variable declaration. This type of form is useful to create function that return multiple parameter. A function must have at least one output parameter but can have zero argument. Example:
 
 ```
 def sum(int first, second;) :int result;{
@@ -55,3 +55,16 @@ def function(int value, second) :int value;{
   ...etc
 };
 ``` 
+
+### Function Call
+A function call is performed passing the name of the function, the input parameters and the output parameters. Input and output parameters are separated by a semicolon. The order of actual parameter must check the order of formal parameter. Example:
+
+```
+head
+int first,second, result;
+def sum(int a,b;) :int result; {
+result = a + b;
+};
+/*In the start block*/
+sum(first, second:result);
+```
